@@ -1,0 +1,6 @@
+{
+  "name": "Year-in-Review Analyst",
+  "description": "A GenAI-powered reflection workspace that turns personal or team records into evidence-backed insights, an editable next-year plan, and a privacy-safe shareable story.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
